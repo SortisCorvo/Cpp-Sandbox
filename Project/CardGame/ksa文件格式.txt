@@ -1,0 +1,5 @@
+#这是注释
+#v1版本
+Account = hello
+Password = 12345678
+player = 小明
