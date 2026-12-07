@@ -81,7 +81,18 @@
   - 习题 [3-6](PrimerPlus\Chapte03\3-6.cpp)
   - 习题 [3-7](PrimerPlus\Chapte03\3-7.cpp)
 - 第四章
+  - 习题 [4-1](PrimerPlus\Chapter04\4-1.cpp)
+  - 习题 [4-2](PrimerPlus\Chapter04\4-2.cpp)
+  - 习题 [4-3](PrimerPlus\Chapter04\4-3.cpp)
+  - 习题 [4-4](PrimerPlus\Chapter04\4-4.cpp)
+  - 习题 [4-5](PrimerPlus\Chapter04\4-5.cpp)
+  - 习题 [4-6](PrimerPlus\Chapter04\4-6.cpp)
+  - 习题 [4-7](PrimerPlus\Chapter04\4-7.cpp)
+  - 习题 [4-8](PrimerPlus\Chapter04\4-8.cpp)
+  - 习题 [4-9](PrimerPlus\Chapter04\4-9.cpp)
+  - 习题 [4-10](PrimerPlus\Chapter04\4-10.cpp)
   - 复习题 [4.12](PrimerPlus\Chapter04\Notes\4.12复习题.md)
+  ---
   - 笔记 [指针](PrimerPlus\Chapter04\Notes\指针.md)
   
 ## 六、Project
