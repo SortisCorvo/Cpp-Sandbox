@@ -16,6 +16,15 @@
 参考书是 *刘汝佳* 老师的 **《算法竞赛入门经典（第二版）》**，这个文件夹是我学习算法的 **主线**，您能看到很多我亲手写的.md文件笔记  
 **另外：** 因为我在 *2026年9月* 进入大学，课余时间变少，包括这个文件夹在内的很多都减缓了更新......  
 #### 目录
+- 第二章
+  - 习题 [2-1](Algorithm/Chapter02/2-1.cpp)
+  - 习题 [2-2](Algorithm/Chapter02/2-2.cpp)
+  - 习题 [2-3](Algorithm/Chapter02/2-3.cpp)
+  - 习题 [2-4](Algorithm/Chapter02/2-4.cpp)
+  - 习题 [2-5](Algorithm/Chapter02/2-5.cpp)
+  - 习题 [2-6-1](Algorithm/Chapter02/2-6-1.cpp)
+  - 习题 [2-6-2](Algorithm/Chapter02/2-6-2.cpp)
+---
   - 原书 P110 例题5-2 [木块问题](Algorithm/Chapter05/Notes/5.8.md)
   - [一些思考](Algorithm/Chapter05/Notes/P105.md)
 
@@ -33,6 +42,7 @@
 - 2026年
   - [1000 超级玛丽游戏](Luogu/1000.cpp)
   - [1001 A+B Problem](luogu/1001.cpp)
+  - [1035 级数求和](Luogu/1035.cpp)
   - [1046 陶陶摘苹果](Luogu/1046.cpp)
   - [1085 不高兴的津津](Luogu/1085.cpp)
   - [1089 津津的储蓄计划](Luogu/1089.cpp)
